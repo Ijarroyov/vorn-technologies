@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ijarroyov.github.io/vorn-technologies/sitemap.xml
